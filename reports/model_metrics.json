@@ -1,12 +1,12 @@
 {
   "candidate_metrics": {
-    "accuracy": 0.31296296296296294,
-    "f1": 0.28239845261121854,
-    "precision": 0.38219895287958117,
-    "recall": 0.22392638036809817,
-    "roc_auc": 0.3759747147525945
+    "accuracy": 0.31608133086876156,
+    "f1": 0.28846153846153844,
+    "precision": 0.38071065989847713,
+    "recall": 0.23219814241486067,
+    "roc_auc": 0.36468599994319306
   },
-  "created_at_utc": "2026-11-22T20:37:12.065243+00:00",
+  "created_at_utc": "2026-11-29T21:36:39.513805+00:00",
   "current_metrics": null,
   "features": [
     "return_1d",
@@ -27,10 +27,10 @@
   "scikit_learn_version": "1.9.0",
   "status": "rejected",
   "symbol": "GLD",
-  "testing_rows": 540,
+  "testing_rows": 541,
   "thresholds": {
     "minimum_accuracy": 0.52,
     "minimum_roc_auc": 0.52
   },
-  "training_rows": 2158
+  "training_rows": 2161
 }
