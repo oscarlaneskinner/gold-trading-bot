@@ -101,3 +101,4 @@ timestamp_utc,symbol,model_path,prediction,probability_up,hypothetical_action,pr
 2026-11-26T22:57:16.020491+00:00,GLD,models/model_old.pkl,UP,0.784622,BUY,327.45
 2026-11-27T22:39:40.760151+00:00,GLD,models/model_old.pkl,UP,0.715311,BUY,334.4
 2026-12-01T04:38:48.812416+00:00,GLD,models/model_old.pkl,UP,0.73086,BUY,332.15
+2026-12-02T12:24:45.439123+00:00,GLD,models/model_old.pkl,UP,0.742456,BUY,330.62
