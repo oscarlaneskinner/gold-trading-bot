@@ -1,6 +1,6 @@
 {
-  "average_buy_hold_return_pct": 122.3,
-  "average_strategy_return_pct": 69.6,
+  "average_buy_hold_return_pct": 117.9,
+  "average_strategy_return_pct": 66.1,
   "config_snapshot": {
     "enable_trailing_stop": false,
     "hold_days": 20,
@@ -14,7 +14,7 @@
   },
   "per_split": [
     {
-      "buy_hold_return_pct": 180.9,
+      "buy_hold_return_pct": 175.3,
       "exit_reasons": {
         "max_hold_days": 83,
         "stop_loss": 5,
@@ -22,35 +22,35 @@
         "trailing_stop": 0
       },
       "split_date": "2019-01-01",
-      "strategy_return_pct": 111.7,
+      "strategy_return_pct": 107.5,
       "trades": 89,
       "win_rate_pct": 58.4
     },
     {
-      "buy_hold_return_pct": 86.9,
+      "buy_hold_return_pct": 83.2,
       "exit_reasons": {
-        "max_hold_days": 61,
+        "max_hold_days": 62,
         "stop_loss": 2,
         "take_profit": 0,
         "trailing_stop": 0
       },
       "split_date": "2021-01-01",
-      "strategy_return_pct": 60.6,
-      "trades": 63,
-      "win_rate_pct": 57.1
+      "strategy_return_pct": 57.2,
+      "trades": 64,
+      "win_rate_pct": 56.2
     },
     {
-      "buy_hold_return_pct": 99.2,
+      "buy_hold_return_pct": 95.2,
       "exit_reasons": {
-        "max_hold_days": 36,
+        "max_hold_days": 37,
         "stop_loss": 2,
         "take_profit": 0,
         "trailing_stop": 0
       },
       "split_date": "2023-01-01",
-      "strategy_return_pct": 36.4,
-      "trades": 38,
-      "win_rate_pct": 55.3
+      "strategy_return_pct": 33.5,
+      "trades": 39,
+      "win_rate_pct": 53.8
     }
   ]
 }
