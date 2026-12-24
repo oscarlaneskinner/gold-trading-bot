@@ -8,8 +8,8 @@ Created today: 0
 Closed today: 0
 Duplicate proposals skipped: 1
 Realized P/L: $0.00
-Unrealized P/L: $-29.61
-Estimated equity: $1970.39
+Unrealized P/L: $-28.75
+Estimated equity: $1971.25
 
 Research shadow mode only.
 Ledger modified: False
