@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:46:49.388098+00:00",
+  "generated_at": "2026-12-29T04:01:01.004504+00:00",
   "report_date": "2026-08-04",
   "mode": "PREVIEW_ONLY",
   "starting_capital": 2000.0,
@@ -10,9 +10,9 @@
   "duplicate_proposals_skipped": 1,
   "invalid_proposals_skipped": 0,
   "realized_pnl_dollars": 0,
-  "unrealized_pnl_dollars": -25.98,
-  "estimated_equity": 1974.02,
-  "estimated_total_return_percent": -1.299,
+  "unrealized_pnl_dollars": -26.65,
+  "estimated_equity": 1973.35,
+  "estimated_total_return_percent": -1.3325,
   "missing_market_data": [],
   "created_today": [],
   "closed_today": [],
@@ -46,9 +46,9 @@
       "pnl_dollars": 0.0,
       "pnl_percent": 0.0,
       "holding_days": 1,
-      "current_price": 274.28,
-      "unrealized_pnl_dollars": -25.98,
-      "unrealized_pnl_percent": -3.7107,
+      "current_price": 274.005,
+      "unrealized_pnl_dollars": -26.65,
+      "unrealized_pnl_percent": -3.8073,
       "last_valued_date": "2026-08-04"
     }
   ],
